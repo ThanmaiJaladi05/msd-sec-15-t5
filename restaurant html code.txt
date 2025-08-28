@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Restaurant Card UI</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f7f7;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .card {
+    width: 350px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .content {
+    padding: 15px 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .restaurant-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #222;
+  }
+
+  .cuisines {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 12px;
+  }
+
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #444;
+    margin-bottom: 10px;
+  }
+
+  .info-label {
+    font-weight: 600;
+    color: #333;
+  }
+
+  .delivery, .payment {
+    flex: 1;
+  }
+
+  .rating-box {
+    display: inline-flex;
+    align-items: center;
+    background: #48c479;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+    width: fit-content;
+  }
+
+  .rating-box .star {
+    margin-left: 5px;
+    font-size: 1rem;
+  }
+
+  .votes-reviews {
+    font-size: 0.75rem;
+    color: #ddd;
+    margin-left: 8px;
+  }
+
+  .order-btn {
+    margin-top: auto;
+    background-color: #ff3f6c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 0;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .order-btn:hover {
+    background-color: #e0355c;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1555992336-03a23c22f28e?auto=format&fit=crop&w=800&q=80" alt="Restaurant Image" />
+    <div class="content">
+      <div class="restaurant-name">Spice Hub</div>
+      <div class="cuisines">Indian, Chinese, Fast Food</div>
+      
+      <div class="info-row">
+        <div class="delivery">
+          <span class="info-label">Delivery:</span> 30-40 min • ?300 for two
+        </div>
+        <div class="payment">
+          <span class="info-label">Payment:</span> COD, Online
+        </div>
+      </div>
+
+      <div class="rating-box">
+        4.5 <span class="star">?</span>
+        <span class="votes-reviews">(250 votes • 180 reviews)</span>
+      </div>
+
+      <button class="order-btn">Order Online</button>
+    </div>
+  </div>
+</body>
+</html>
